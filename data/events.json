@@ -1,46 +1,6 @@
 {
   "events": [
     {
-      "date": "13 oktober",
-      "title": "Comedy Club Down Under",
-      "venue": "Theater Castellum",
-      "city": "Alphen a/d/ Rijn",
-      "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
-      "category": "pro"
-    },
-    {
-      "date": "22 oktober",
-      "title": "Comedy Events",
-      "venue": "",
-      "city": "Alblasserdam",
-      "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
-      "category": "openmic / try-out"
-    },
-    {
-      "date": "26 oktober",
-      "title": "Voorronde Comedy Talent Award (5 min)",
-      "venue": "Comedyhuis Club",
-      "city": "Utrecht",
-      "description": "",
-      "ticketLink": "https://shop.weeztix.com/844347e2-7806-4e25-b505-2b98664d1de1/tickets?_gl=1%2a1amkeqt%2a_gcl_au%2aMTUyNzc4MDUuMTc0OTAyOTAyMy43NzY4Mzk3NjguMTc1MjQ4NjgyMC4xNzUyNDg3OTEw%2a_ga%2aMTIwNDk4ODMxNS4xNzQxMDcxODI2%2a_ga_FJC9TDPCJ3%2aczE3NTI0ODMzODYkbzIzMSRnMSR0MTc1MjQ4ODAxOCRqNTYkbDAkaDU0MTkxMzc0Mw..&shop_code=jaa3m4x9&original_referer=https%3A%2F%2Fdashboard.weeztix.com%2F&event=bab9dc50-11b0-4f1f-a8bf-49ca113b7c35",
-      "imageUrl": "",
-      "category": "wedstrijd"
-    },
-    {
-      "date": "28 oktober",
-      "title": "Club Haug Open Mic",
-      "venue": "Club Haug",
-      "city": "Rotterdam",
-      "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
-      "category": "openmic / try-out"
-    },
-    {
       "date": "9 januari",
       "title": "Enthousiasper Comedy Night",
       "venue": "",
@@ -61,6 +21,26 @@
       "category": "openmic / try-out"
     },
     {
+      "date": "2026-11-14",
+      "title": "Buitenboord Comedy Cafe",
+      "venue": "Theater Het Park",
+      "city": "Hoorn",
+      "description": "",
+      "ticketLink": "https://hetpark.nl/agenda/buitenboord-comedy-cafe-10384587/",
+      "imageUrl": "",
+      "category": "pro"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Cool Comedy Cafe",
+      "venue": "Cool Kunst en Cultuur, Rodi Media zaal",
+      "city": "Heerhugowaard",
+      "description": "",
+      "ticketLink": "",
+      "imageUrl": "",
+      "category": "pro"
+    },
+    {
       "date": "2026-11-19",
       "title": "Haagse Spot",
       "venue": "Theater Regentes",
@@ -73,8 +53,18 @@
     {
       "date": "2026-11-27",
       "title": "Raimkes Comedy Avond",
-      "venue": "",
+      "venue": "Het Gele Huis",
       "city": "Breda",
+      "description": "",
+      "ticketLink": "https://hetgelehuisinprincenhage.com/agenda/activiteiten/cabaret/een-avondvullende-comedytrain//?fbclid=IwY2xjawVkCC9leHRuA2FlbQIxMABwZG9mBWJyaWQRMUlnWlFUcGJqUVNBaXQ0UUtzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEftQ7M8lDbZu3bUvJo6KHa3408FoQDTslvCpLW3_7AplfNer2ROo158Ik-Dx0_aem_7sN9v8ltoi79I5MXsKAsnA#aanmelden",
+      "imageUrl": "",
+      "category": "openmic / try-out"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Comedy Corner",
+      "venue": "",
+      "city": "Hilversum",
       "description": "",
       "ticketLink": "",
       "imageUrl": "",
