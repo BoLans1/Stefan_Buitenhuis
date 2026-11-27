@@ -3,21 +3,21 @@
     {
       "date": "9 januari",
       "title": "Enthousiasper Comedy Night",
-      "venue": "",
+      "venue": "Oude Parochiehuis",
       "city": "Meijdrecht",
       "description": "",
       "ticketLink": "https://oudeparochiehuis.nl/evenementen/enthousiasper-presents-comedy-night-openmic/",
-      "imageUrl": "",
+      "imageUrl": "start 20.00 uur",
       "category": "openmic / try-out"
     },
     {
       "date": "2026-04-17",
       "title": "Enthousiasper Comedy Night",
-      "venue": "",
+      "venue": "Vestzaktheater",
       "city": "Uden",
       "description": "",
       "ticketLink": "https://www.ticketkantoor.nl/shop/comedy17",
-      "imageUrl": "",
+      "imageUrl": "20.00u - 22.30u",
       "category": "openmic / try-out"
     },
     {
@@ -27,17 +27,17 @@
       "city": "Breda",
       "description": "",
       "ticketLink": "https://hetgelehuisinprincenhage.com/agenda/activiteiten/cabaret/een-avondvullende-comedytrain//?fbclid=IwY2xjawVkCC9leHRuA2FlbQIxMABwZG9mBWJyaWQRMUlnWlFUcGJqUVNBaXQ0UUtzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEftQ7M8lDbZu3bUvJo6KHa3408FoQDTslvCpLW3_7AplfNer2ROo158Ik-Dx0_aem_7sN9v8ltoi79I5MXsKAsnA#aanmelden",
-      "imageUrl": "",
+      "imageUrl": "20.00 - 22.00 uur",
       "category": "openmic / try-out"
     },
     {
       "date": "2026-12-23",
       "title": "Comedy Corner",
-      "venue": "",
+      "venue": "De Vioolkist",
       "city": "Hilversum",
       "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
+      "ticketLink": "https://www.livehilversum.com/nl/uitagenda/2360125476/comedy-corner",
+      "imageUrl": "19.00 - 22.30 uur",
       "category": "openmic / try-out"
     },
     {
@@ -56,8 +56,8 @@
       "venue": "Theater De Kom",
       "city": "Nieuwegein",
       "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
+      "ticketLink": "https://www.dekom.nl/agenda/komedycafe-5j3b",
+      "imageUrl": "start 20.30u",
       "category": "pro"
     }
   ],
