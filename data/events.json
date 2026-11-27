@@ -6,7 +6,17 @@
       "venue": "",
       "city": "Meijdrecht",
       "description": "",
-      "ticketLink": "",
+      "ticketLink": "https://oudeparochiehuis.nl/evenementen/enthousiasper-presents-comedy-night-openmic/",
+      "imageUrl": "",
+      "category": "openmic / try-out"
+    },
+    {
+      "date": "2026-04-17",
+      "title": "Enthousiasper Comedy Night",
+      "venue": "",
+      "city": "Uden",
+      "description": "",
+      "ticketLink": "https://www.ticketkantoor.nl/shop/comedy17",
       "imageUrl": "",
       "category": "openmic / try-out"
     },
@@ -25,16 +35,6 @@
       "title": "Comedy Corner",
       "venue": "",
       "city": "Hilversum",
-      "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
-      "category": "openmic / try-out"
-    },
-    {
-      "date": "2027-01-16",
-      "title": "Enthousiasper Comedy Night",
-      "venue": "",
-      "city": "Uden",
       "description": "",
       "ticketLink": "",
       "imageUrl": "",
