@@ -11,46 +11,6 @@
       "category": "openmic / try-out"
     },
     {
-      "date": "2026-11-13",
-      "title": "Nieuw Werk ",
-      "venue": "De Kempenaerstudio",
-      "city": "Amsterdam",
-      "description": "Theatersetting, 30 minuten",
-      "ticketLink": "",
-      "imageUrl": "",
-      "category": "openmic / try-out"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "Buitenboord Comedy Cafe",
-      "venue": "Theater Het Park",
-      "city": "Hoorn",
-      "description": "",
-      "ticketLink": "https://hetpark.nl/agenda/buitenboord-comedy-cafe-10384587/",
-      "imageUrl": "",
-      "category": "pro"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "Cool Comedy Cafe",
-      "venue": "Cool Kunst en Cultuur, Rodi Media zaal",
-      "city": "Heerhugowaard",
-      "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
-      "category": "pro"
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Haagse Spot",
-      "venue": "Theater Regentes",
-      "city": "Den Haag",
-      "description": "Theatersetting, 20 minuten",
-      "ticketLink": "",
-      "imageUrl": "",
-      "category": "openmic / try-out"
-    },
-    {
       "date": "2026-11-27",
       "title": "Raimkes Comedy Avond",
       "venue": "Het Gele Huis",
@@ -69,6 +29,36 @@
       "ticketLink": "",
       "imageUrl": "",
       "category": "openmic / try-out"
+    },
+    {
+      "date": "2027-01-16",
+      "title": "Enthousiasper Comedy Night",
+      "venue": "",
+      "city": "Uden",
+      "description": "",
+      "ticketLink": "",
+      "imageUrl": "",
+      "category": "openmic / try-out"
+    },
+    {
+      "date": "2027-01-28",
+      "title": "Comedy Events",
+      "venue": "",
+      "city": "Zeist",
+      "description": "",
+      "ticketLink": "",
+      "imageUrl": "",
+      "category": "openmic / try-out"
+    },
+    {
+      "date": "2027-04-09",
+      "title": "KOMedy Cafe",
+      "venue": "Theater De Kom",
+      "city": "Nieuwegein",
+      "description": "",
+      "ticketLink": "",
+      "imageUrl": "",
+      "category": "pro"
     }
   ],
   "news": []
