@@ -21,16 +21,6 @@
       "category": "openmic / try-out"
     },
     {
-      "date": "2026-11-27",
-      "title": "Raimkes Comedy Avond",
-      "venue": "Het Gele Huis",
-      "city": "Breda",
-      "description": "",
-      "ticketLink": "https://hetgelehuisinprincenhage.com/agenda/activiteiten/cabaret/een-avondvullende-comedytrain//?fbclid=IwY2xjawVkCC9leHRuA2FlbQIxMABwZG9mBWJyaWQRMUlnWlFUcGJqUVNBaXQ0UUtzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEftQ7M8lDbZu3bUvJo6KHa3408FoQDTslvCpLW3_7AplfNer2ROo158Ik-Dx0_aem_7sN9v8ltoi79I5MXsKAsnA#aanmelden",
-      "imageUrl": "20.00 - 22.00 uur",
-      "category": "openmic / try-out"
-    },
-    {
       "date": "2026-12-23",
       "title": "Comedy Corner",
       "venue": "De Vioolkist",
@@ -51,6 +41,16 @@
       "category": "openmic / try-out"
     },
     {
+      "date": "2027-03-05",
+      "title": "Comedy Corner",
+      "venue": "",
+      "city": "Nijmegen",
+      "description": "",
+      "ticketLink": "",
+      "imageUrl": "",
+      "category": "openmic / try-out"
+    },
+    {
       "date": "2027-04-09",
       "title": "KOMedy Cafe",
       "venue": "Theater De Kom",
@@ -58,6 +58,16 @@
       "description": "",
       "ticketLink": "https://www.dekom.nl/agenda/komedycafe-5j3b",
       "imageUrl": "start 20.30u",
+      "category": "pro"
+    },
+    {
+      "date": "2027-06-26",
+      "title": "Lachen om Labels'",
+      "venue": "Theater Fazant",
+      "city": "Deventer",
+      "description": "",
+      "ticketLink": "",
+      "imageUrl": "",
       "category": "pro"
     }
   ],
