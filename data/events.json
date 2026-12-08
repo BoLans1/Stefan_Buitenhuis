@@ -43,11 +43,11 @@
     {
       "date": "2027-03-05",
       "title": "Comedy Corner",
-      "venue": "",
+      "venue": "Thiemeloods",
       "city": "Nijmegen",
       "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
+      "ticketLink": "https://shop.ikbenaanwezig.nl/tickets/event/comedy-corner-nijmegen-try-out-1900--05-03-2027",
+      "imageUrl": "19.00 - 22.30 uur",
       "category": "openmic / try-out"
     },
     {
@@ -62,12 +62,12 @@
     },
     {
       "date": "2027-06-26",
-      "title": "Lachen om Labels'",
+      "title": "Lachen om Labels",
       "venue": "Theater Fazant",
       "city": "Deventer",
       "description": "",
-      "ticketLink": "",
-      "imageUrl": "",
+      "ticketLink": "https://theaterfazant.nl/event/comedynight-special-lachen-om-labels/",
+      "imageUrl": "20.00 - 22.00",
       "category": "pro"
     }
   ],
