@@ -41,6 +41,16 @@
       "category": "openmic / try-out"
     },
     {
+      "date": "2027-01-21",
+      "title": "Theatercafe Dubbel",
+      "venue": "Theatercafe Dubbel",
+      "city": "Meppel",
+      "description": "",
+      "ticketLink": "",
+      "imageUrl": "",
+      "category": "Headliner"
+    },
+    {
       "date": "2027-01-28",
       "title": "Comedy Events",
       "venue": "",
@@ -68,7 +78,7 @@
       "description": "",
       "ticketLink": "",
       "imageUrl": "",
-      "category": "pro"
+      "category": "Headliner"
     },
     {
       "date": "2027-04-09",
@@ -78,7 +88,7 @@
       "description": "",
       "ticketLink": "https://www.dekom.nl/agenda/komedycafe-5j3b",
       "imageUrl": "start 20.30u",
-      "category": "pro"
+      "category": "proshow"
     },
     {
       "date": "2027-06-26",
@@ -88,8 +98,15 @@
       "description": "",
       "ticketLink": "https://theaterfazant.nl/event/comedynight-special-lachen-om-labels/",
       "imageUrl": "20.00 - 22.00",
-      "category": "pro"
+      "category": "proshow"
     }
   ],
-  "news": []
+  "news": [
+    {
+      "title": "ComedyMatch 2027",
+      "text": "Ik doe mee aan ComedyMatch 2027. Mijn voorronde is op vrijdag 29 januari.",
+      "ctaText": "",
+      "ctaLink": ""
+    }
+  ]
 }
